@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    background-color: rgba(233, 230, 234, 0.737);
+}
+
+h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(121, 19, 155);
+    text-align: center;
+}
+.travel-contain {
+    display: flex;
+    justify-content: center;
+}
+.travel-list {
+    margin-top: 50px;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    flex-wrap: wrap;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.card {
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+    background-color: rgb(235, 243, 251);
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+.destiny {
+    font-size: 18px;
+    color: rgb(95, 16, 128);
+    font-weight: 600;
+}
+.dates {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    text-align: center;
+    align-items: center;
+}
+.img {
+    border-radius: 15px;
+    align-self: center;
+}
+.notes {
+    text-align: center;
+    width: 90%;
+}
